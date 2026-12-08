@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#a9eaff">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Bee Friend">
+  <title>Bee Friend — A little touch-and-play game</title>
+  <link rel="stylesheet" href="bee-game.css">
+</head>
+<body>
+  <main class="game" aria-label="Bee Friend game">
+    <header class="topbar">
+      <div class="brand"><span class="brand-bee" aria-hidden="true">🐝</span><span>Bee Friend</span></div>
+      <div class="score" aria-label="Bees caught"><span aria-hidden="true">🌼</span> <span id="score">0</span></div>
+    </header>
+    <section class="intro" aria-label="How to play">
+      <h1>Can you catch the bee?</h1>
+      <p>Tap the happy bee and watch the garden sparkle!</p>
+    </section>
+    <div class="playfield" id="playfield">
+      <canvas id="garden" aria-label="A little bee is flying around a sunny flower garden. Tap the bee to catch it." role="img"></canvas>
+      <div class="toast" id="toast" aria-live="polite" aria-atomic="true">Great catching! ✨</div>
+    </div>
+    <footer><span aria-hidden="true">🌸</span> Keep playing, little explorer! <span aria-hidden="true">🌸</span></footer>
+  </main>
+  <script src="bee-game.js" defer></script>
+</body>
+</html>
